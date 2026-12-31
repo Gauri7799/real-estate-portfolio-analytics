@@ -73,9 +73,9 @@ The full design is a 15-table SQL Server schema (`sql/01_schema.sql`), including
 
 ## Screenshots
 
-![Executive Summary](image/executive_summary.png)
-![Delinquency](image/delinquency.png)
-![Leasing](image/leasing.png)
+![Executive Summary](image/executive summary.png)
+![Delinquency](image/Delinquency.png)
+![Leasing](image/Leasing.png)
 
 ## Repository layout
 
