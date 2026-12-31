@@ -28,7 +28,7 @@ The full design is a 15-table SQL Server schema (`sql/01_schema.sql`), including
 - **Leases** is a hybrid: it describes a contract but also drives occupancy.
 - All relationships are one-to-many with single-direction filtering. The Properties, Units, Leases and Charges chain is a snowflake rather than a pure star, which I accepted for clarity.
 
-[Insert a screenshot of the Model view here.]
+![Modelview](Image/Modelview.png)
 
 ## Key metrics
 
