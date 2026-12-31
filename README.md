@@ -48,7 +48,7 @@ The full design is a 15-table SQL Server schema (`sql/01_schema.sql`), including
 - **Oak Ridge** has the highest delinquency rate at 14% ($134.7K overdue on $947.9K billed), about 41% of the portfolio's overdue balance, even though it is fully occupied.
 - 27 of the 57 active leases are month-to-month.
 - Only 1 lease expires within the next 90 days.
-- [Add one finding from the ageing chart after confirming which bucket holds most of the balance.]
+- Most of the balance is overdue more than 61 days as reflected by aging chart for all the 3 properties
 
 ## Data issues found and how I handled them
 
